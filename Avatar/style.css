@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*
+{
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  padding: 0;
+  margin: 0;
+  color: white;
+  text-decoration: none;
+}
+
+body
+{
+    background-image: linear-gradient(to right , #01022d , #000);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container
+{
+    background-image: linear-gradient(to right , #01022d 30% , #00000088)
+    ,url(avatar.webp);
+
+
+    width: 90%;
+    height: 570px;
+    background-position: center;
+    
+}
+
+.container:hover
+{
+  background-image: linear-gradient(to right , #01022d 30% , transparent) ,
+     url(avatar.webp);
+}
+
+
+header
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+
+.logo
+{
+  font-size: 30px;
+  text-transform: uppercase;
+}
+
+ul
+{
+  width: 60%;
+  list-style: none;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+ul a
+{
+  border-bottom: solid 2px transparent;
+  transition: 1s;
+}
+
+ul a:hover 
+{
+  border-bottom: 2px solid white;
+}
+
+
+.content 
+{
+  color:white;
+  width: 50%;
+  margin-top: 100px;
+  padding:30px;
+}
+
+.content button
+{
+  color: black;
+  margin-top: 20px;
+  font-size: 20px;
+  padding: 0 10px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  transition: 0.7s;
+  cursor: pointer;
+}
+
+.content button:hover
+{
+  border: 2px solid white;
+  background-color: transparent;
+  color: white;
+}
+
+
+.content h2
+{
+  font-size: 100px;
+  text-transform: uppercase;
+}
+
+
+.content p
+{
+  letter-spacing: 2px;
+  width: 350px;
+  padding: 10px 0;
+}
